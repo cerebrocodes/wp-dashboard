@@ -39,7 +39,7 @@ Repeat for as many tabs as needed, all assigned to the same dashboard.
 
 Place this shortcode in any post, page, or widget:
 
-[wp-dashboard slug="homepage"]
+´´´[wp-dashboard slug="homepage"]´´´
 
 Replace `homepage` with the slug of your dashboard term.
 
