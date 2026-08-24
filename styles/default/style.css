@@ -1,0 +1,52 @@
+/* Basic dashboard styles */
+.wp-dashboard {
+	border: 1px solid #ddd;
+	border-radius: 4px;
+	background: #fff;
+	margin-bottom: 1.5em;
+}
+
+.wp-dashboard-tabs {
+	display: flex;
+	flex-wrap: wrap;
+	list-style: none;
+	margin: 0;
+	padding: 0;
+	border-bottom: 1px solid #ddd;
+}
+
+.wp-dashboard-tabs li {
+	margin: 0;
+}
+
+.wp-dashboard-tab-btn {
+	background: #f7f7f7;
+	border: none;
+	border-right: 1px solid #ddd;
+	padding: 10px 20px;
+	cursor: pointer;
+	font-size: 14px;
+	transition: background 0.2s;
+}
+
+.wp-dashboard-tab-btn:hover {
+	background: #e7e7e7;
+}
+
+.wp-dashboard-tab-btn.active {
+	background: #fff;
+	border-bottom: 2px solid #0073aa;
+	font-weight: 600;
+}
+
+.wp-dashboard-content {
+	padding: 20px;
+}
+
+.wp-dashboard-tab-panel {
+	display: none;
+}
+
+.wp-dashboard-tab-panel.active {
+	display: block;
+}
